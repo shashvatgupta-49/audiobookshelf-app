@@ -24,6 +24,7 @@ import com.audiobookshelf.app.plugins.AbsDatabase
 import com.audiobookshelf.app.plugins.AbsDownloader
 import com.audiobookshelf.app.plugins.AbsFileSystem
 import com.audiobookshelf.app.plugins.AbsLogger
+import com.audiobookshelf.app.publish.EngagePublisher
 import com.getcapacitor.BridgeActivity
 
 
@@ -55,6 +56,9 @@ class MainActivity : BridgeActivity() {
 
     super.onCreate(savedInstanceState)
     Log.d(tag, "onCreate")
+
+    // Initialize Engage SDK publishing
+    EngagePublisher.publishPeriodically(applicationContext)
 
     // Update the margins to handle edge-to-edge enforced in SDK 35
     // See: https://developer.android.com/develop/ui/views/layout/edge-to-edge

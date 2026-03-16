@@ -21,4 +21,6 @@ ext {
     test_runner_version = '1.1.0'
     coreSplashScreenVersion = '1.0.1'
     androidxWebkitVersion = '1.12.1'
+    engageVersion = '1.5.11'
+    workVersion = '2.9.1'
 }

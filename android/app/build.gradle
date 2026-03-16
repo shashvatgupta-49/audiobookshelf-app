@@ -127,6 +127,15 @@ dependencies {
 
   // Jackson for JSON
   implementation 'com.fasterxml.jackson.module:jackson-module-kotlin:2.12.2'
+
+  // Engage SDK
+  implementation "com.google.android.engage:engage-core:$engageVersion"
+
+  // WorkManager
+  implementation "androidx.work:work-runtime-ktx:$workVersion"
+
+  // Coroutines Play Services
+  implementation "org.jetbrains.kotlinx:kotlinx-coroutines-play-services:$kotlin_coroutines_version"
 }
 
 apply from: 'capacitor.build.gradle'

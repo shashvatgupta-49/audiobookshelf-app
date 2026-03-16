@@ -107,6 +107,19 @@
             android:name="android.support.FILE_PROVIDER_PATHS"
             android:resource="@xml/file_paths" />
         </provider>
+
+        <!-- Engage SDK Broadcast Receiver -->
+        <receiver
+            android:name=".publish.EngageBroadcastReceiver"
+            android:permission="com.google.android.engage.REQUEST_ENGAGE_DATA"
+            android:exported="true"
+            android:enabled="true">
+            <intent-filter>
+                <action android:name="com.google.android.engage.action.PUBLISH_RECOMMENDATION" />
+                <action android:name="com.google.android.engage.action.PUBLISH_FEATURED" />
+                <action android:name="com.google.android.engage.action.PUBLISH_CONTINUATION" />
+            </intent-filter>
+        </receiver>
     </application>
 
 </manifest>
